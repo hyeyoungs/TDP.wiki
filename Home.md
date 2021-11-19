@@ -1,5 +1,5 @@
 # Welcome to the TDP wiki!
-## We are developing with Picham and switching to spring.
+## We are developing with flask and switching to spring.
 # Warning
 - This page is being implemented with Spring.
 - Go to the page below for accurate data and guides.
