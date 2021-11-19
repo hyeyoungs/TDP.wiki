@@ -1,6 +1,7 @@
 # Welcome to the TDP wiki!
 ## We are developing with Picham and switching to spring.
-<span style="color:red">Warning</span>
+# Warning
+<span style="color:red">붉은 색</span>
 - This page is being implemented with Spring.
 - Go to the page below for accurate data and guides.
 ---
