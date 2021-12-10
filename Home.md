@@ -12,3 +12,9 @@ http://www.tildp.shop/
 - [1차 프로젝트 with Flask] 2021-09-23 ~ 2021-09-30 
 - [2차 프로젝트 with Flask] 2021-10-05 ~ 2021-10-19 
 - [3차 프로젝트 with Spring] 2021-11-19 ~ 2021-12-09
+
+### ⭐️ 팀원소개
+- [이호상](https://github.com/dpdtydz) (PM, Developer) 
+- [김혜영](https://github.com/0sunzero0) (Developer) 
+- [이진권](https://github.com/dlwlsrnjs) (Developer) 
+- [이수영](https://github.com/imdduoming) (Developer) 
