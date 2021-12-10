@@ -9,6 +9,6 @@ http://www.tildp.shop/
 ![image](https://user-images.githubusercontent.com/29566893/145543404-bd53a5fe-3286-47b9-a05f-4aec01bd7419.png)
 
 ### 🔥 개발기간
-[1차 프로젝트 with Flask] 2021-09-23 ~ 2021-09-30 
-[2차 프로젝트 with Flask] 2021-10-05 ~ 2021-10-19 
-[3차 프로젝트 with Spring] 2021-11-19 ~ 2021-12-09
+- [1차 프로젝트 with Flask] 2021-09-23 ~ 2021-09-30 
+- [2차 프로젝트 with Flask] 2021-10-05 ~ 2021-10-19 
+- [3차 프로젝트 with Spring] 2021-11-19 ~ 2021-12-09
