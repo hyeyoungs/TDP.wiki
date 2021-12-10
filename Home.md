@@ -7,9 +7,9 @@ TIL을 매일 작성할 수 있도록 알림 제공하고 TIL을 간편하게 �
 ![image](https://user-images.githubusercontent.com/29566893/145543404-bd53a5fe-3286-47b9-a05f-4aec01bd7419.png)
 
 ### 🔥 개발기간
-- [1차 프로젝트 with Flask] 2021-09-23 ~ 2021-09-30 
-- [2차 프로젝트 with Flask] 2021-10-05 ~ 2021-10-19 
-- [3차 프로젝트 with Spring] 2021-11-19 ~ 2021-12-09
+- 1차 프로젝트 `Flask`  2021-09-23 ~ 2021-09-30 
+- 2차 프로젝트 `Flask`  2021-10-05 ~ 2021-10-19 
+- 3차 프로젝트 `Spring` 2021-11-19 ~ 2021-12-09
 
 ### ⭐️ 팀원소개
 [dpdtydz](https://github.com/dpdtydz), [imdduoming](https://github.com/imdduoming), [dlwlsrnjs](https://github.com/dlwlsrnjs), [0sunzero0](https://github.com/0sunzero0)
