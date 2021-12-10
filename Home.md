@@ -1,4 +1,4 @@
-## Welcome to the TDP-Spring wiki!
+## Welcome to the TDP-Spring Wiki!
 ### 🔗 링크
 http://www.tildp.shop/
 
