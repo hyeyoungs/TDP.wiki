@@ -12,4 +12,4 @@ TIL을 매일 작성할 수 있도록 알림 제공하고 TIL을 간편하게 �
 - 3차 프로젝트 `Spring` 2021-11-19 ~ 2021-12-09
 
 ### ⭐️ 팀원소개
-[dpdtydz](https://github.com/dpdtydz), [imdduoming](https://github.com/imdduoming), [dlwlsrnjs](https://github.com/dlwlsrnjs), [0sunzero0](https://github.com/0sunzero0)
+[dpdtydz](https://github.com/dpdtydz), [0sunzero0](https://github.com/0sunzero0), [dlwlsrnjs](https://github.com/dlwlsrnjs), [imdduoming](https://github.com/imdduoming)
