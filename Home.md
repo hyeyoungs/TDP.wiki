@@ -10,6 +10,7 @@ TIL을 매일 작성할 수 있도록 알림 제공하고 TIL을 간편하게 �
 - 1차 프로젝트 `Flask`  2021-09-23 ~ 2021-09-30 → [`1차 KPT 회고`](https://github.com/0sunzero0/TDP/wiki/5.-KTP-First-Project-Retrospective)
 - 2차 프로젝트 `Flask`  2021-10-05 ~ 2021-10-19 → [`2차 KPT 회고`](https://github.com/0sunzero0/TDP/wiki/6.-KTP-Second-Project-Retrospective)
 - 3차 프로젝트 `Spring` 2021-11-19 ~ 2021-12-09
+- Final 프로젝트 `Spring` 2021-12-13 ~ 2021-12-30
 
 ### ⭐️ 팀원소개
 [dpdtydz](https://github.com/dpdtydz), [0sunzero0](https://github.com/0sunzero0), [dlwlsrnjs](https://github.com/dlwlsrnjs), [imdduoming](https://github.com/imdduoming)
