@@ -1,8 +1,9 @@
 ## Welcome to the TDP-Spring Wiki!
 
 ### 📝 소개
-TIL을 매일 작성할 수 있도록 알림 제공하고 TIL을 간편하게 작성 할 수 있게 만들어 주는 서비스입니다.
-![image](https://user-images.githubusercontent.com/29566893/145543404-bd53a5fe-3286-47b9-a05f-4aec01bd7419.png)
+> TIL을 매일 작성할 수 있도록 알림 제공하고 TIL을 간편하게 작성 할 수 있게 만들어 주는 서비스입니다.
+
+<img width="700" src="https://user-images.githubusercontent.com/29566893/145543404-bd53a5fe-3286-47b9-a05f-4aec01bd7419.png">
 
 ### 🔥 개발기간
 - 1차 프로젝트 `Flask`  2021-09-23 ~ 2021-09-30 → [`1차 KPT 회고`](https://github.com/0sunzero0/TDP/wiki/5.-KTP-First-Project-Retrospective)
