@@ -8,7 +8,7 @@
 ### 🔥 개발기간
 - 1차 프로젝트 `Flask`  2021-09-23 ~ 2021-09-30 [(1차 KPT 회고 - WIKI)](https://github.com/0sunzero0/TDP/wiki/5.-KTP-First-Project-Retrospective)
 - 2차 프로젝트 `Flask`  2021-10-05 ~ 2021-10-19 [(2차 KPT 회고 - WIKI)](https://github.com/0sunzero0/TDP/wiki/6.-KTP-Second-Project-Retrospective)
-- 3차 프로젝트 `Spring` 2021-11-19 ~ 2021-12-09 [(3차 KPT 회고 - WIKI)](https://github.com/0sunzero0/TDP-Spring/wiki/4.-3%EC%B0%A8-KPT-%ED%9A%8C%EA%B3%A0)
+- 3차 프로젝트 `Spring` 2021-11-19 ~ 2021-12-09 [(3차 KPT 회고 - WIKI)](https://github.com/0sunzero0/TDP-Spring/wiki/5.-3%EC%B0%A8-KPT-%ED%9A%8C%EA%B3%A0)
 - Final 프로젝트 `Spring` 2021-12-13 ~ 2021-12-30
 
 ### ⭐️ 팀원소개
