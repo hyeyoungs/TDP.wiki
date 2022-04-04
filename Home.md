@@ -12,4 +12,4 @@
 - Final 프로젝트 `Spring` 2021-12-13 ~ 2021-12-30
 
 ### ⭐️ 팀원소개
- [0sunzero0](https://github.com/0sunzero0), [imdduoming](https://github.com/imdduoming), [dlwlsrnjs](https://github.com/dlwlsrnjs), [dpdtydz](https://github.com/dpdtydz)
+[imdduoming](https://github.com/imdduoming), [hyeyoungs](https://github.com/hyeyoungs), [dpdtydz](https://github.com/dpdtydz), [dlwlsrnjs](https://github.com/dlwlsrnjs)
